@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'sha256-/sFLtOYWtyW0relSPvwqR9lyZIiKV3ogRu99RBL2YOY='; style-src-attr 'none'; img-src 'self'; font-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'sha256-nCptBOYcGA8lcM+6uqfTa3alRIjEIa1qkkPck1YoGr8='; style-src-attr 'none'; img-src 'self'; font-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -34,6 +34,7 @@
     .links a:active { filter: brightness(1.12); }
     /* LINEの緑は白文字のコントラスト（4.5:1以上）を満たす濃さにする */
     .links .is-line a { background: #06803f; border-color: #06803f; }
+    .links .is-line a:active { filter: none; background: #056a34; }
     .icon { display: grid; place-items: center; width: 26px; height: 26px; flex-shrink: 0; }
     .icon svg { width: 24px; height: 24px; }
     .label { flex: 1; }
@@ -45,7 +46,7 @@
       .logo-word { height: 17px; }
     }
     @media (max-width: 360px) {
-      .intro { padding: 22px 20px 20px; }
+      .intro { padding: 22px 24px 20px; }
       .copy { font-size: 22px; }
       .tag { margin-top: 16px; }
     }
